@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./scene--Axma1o0.js","./language-DyOlduDW.js","./language-BFQWks-0.css","./memory-video-Ye-h6iOf.js"])))=>i.map(i=>d[i]);
+import{a as e,n as t,r as n,t as r}from"./language-DyOlduDW.js";n(new URL(new URL(`bgm2-CJEvzIFv.mp3`,import.meta.url).href,``+import.meta.url).href),t([new URL(new URL(`maze-C8r10QUt.webp`,import.meta.url).href,``+import.meta.url).href,...Object.values(e)],()=>r(()=>import(`./scene--Axma1o0.js`),__vite__mapDeps([0,1,2,3]),import.meta.url));
