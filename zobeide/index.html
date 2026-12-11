@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Zobeide 佐贝伊德 · Three Invisible Cities</title>
+  <script type="module" crossorigin src="../assets/zobeide-BTBKdZ9b.js"></script>
+  <link rel="modulepreload" crossorigin href="../assets/language-DyOlduDW.js">
+  <link rel="stylesheet" crossorigin href="../assets/language-BFQWks-0.css">
+  <link rel="stylesheet" crossorigin href="../assets/zobeide-DUSeorun.css">
+</head>
+<body data-mode="play" data-city="zobeide">
+
+<section id="load-screen" class="load-screen" role="status" aria-live="polite">
+  <p class="load-kicker">THREE INVISIBLE CITIES</p>
+  <p id="load-message">正在载入城市…</p>
+  <p id="load-detail" class="load-detail"></p>
+  <button id="load-retry" class="story-button" type="button" hidden>重新载入</button>
+</section>
+<noscript>请启用浏览器 JavaScript 后重新打开。</noscript>
+<main>
+  <figure aria-label="佐贝伊德拼贴">
+    <div class="viewport">
+      <div class="stage" aria-label="佐贝伊德画布" tabindex="0">
+        <img class="base" src="../assets/maze-C8r10QUt.webp" alt="白色墙面围绕一段通向门洞的宽楼梯" draggable="false">
+        <div class="objects"></div>
+      </div>
+    </div>
+  </figure>
+  <div class="edge" aria-hidden="true"></div>
+  <h1 class="brand"><small>02 / 欲望之城</small>Zobeide <span>佐贝伊德</span></h1>
+  <details class="city-menu">
+    <summary aria-label="城市选项">···</summary>
+    <nav aria-label="城市选项"><a class="link" href="../index.html">上一章 · 扎伊拉</a><button class="link" id="reset" type="button">重新探索</button></nav>
+  </details>
+  <section class="palette" aria-labelledby="inventory-title">
+    <p id="feedback" role="status"></p>
+    <div class="chapter-end" hidden>
+      <button class="story-button" id="read-full" type="button">读完整原文</button>
+      <a class="story-button next-chapter" href="../ersilia/index.html">下一章 · 艾尔西里亚 <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="inventory" id="city-inventory">
+      <h2 id="inventory-title">梦中之物</h2>
+      <div class="tiles"></div>
+    </div>
+    <button class="inventory-toggle" id="inventory-toggle" type="button" aria-expanded="false" aria-controls="city-inventory">梦中之物 <span aria-hidden="true">⌃</span></button>
+    <button class="link finish-search" id="ending" type="button" hidden>结束追寻</button>
+  </section>
+  <section class="reader" aria-label="佐贝伊德原文" inert>
+    <blockquote id="passage" aria-live="polite"></blockquote>
+    <button class="story-button" id="continue" type="button">继续</button>
+  </section>
+<dialog class="full-text" aria-labelledby="full-text-title">
+  <header>
+    <h2 id="full-text-title">佐贝伊德 · 完整原文</h2>
+    <form method="dialog">
+      <button class="link" type="submit" autofocus>回到画面</button>
+    </form>
+  </header>
+  <div class="full-text-body" tabindex="0"></div>
+  <p class="reading-source">伊塔洛·卡尔维诺《看不见的城市》 · 中文译文由用户提供</p>
+</dialog>
+</main>
+<img class="ghost" alt="">
+</body>
+</html>
